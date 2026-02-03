@@ -1,4 +1,9 @@
 ## Hi there 👋
+I'm Mohamed Roshdey
+Chief Technology Officer | CTO who turns business promises into technical decisions without burning teams
+
+20+ years of experience with a demonstrated history of working in the computer software production industry with a dynamic background in the field of software production, I bring forth a wealth of experience garnered from working across different business specializations and levels.
+My journey has been marked by successfully guiding and overseeing multifaceted teams through various projects and product initiatives.
 
 <!--
 **RoshdeyDrive/RoshdeyDrive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
